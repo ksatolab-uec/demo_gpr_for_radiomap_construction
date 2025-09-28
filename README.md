@@ -1,4 +1,4 @@
-# Gaussian Process Radio Map (GPR)
+# Gaussian Process Regression for Radio Map Construction
 
 Demo for **radio map construction** using **Gaussian Process Regression (GPR)** with switchable kernels and mean models.  
 Supports both **GUI (Streamlit)** and **CUI (CLI)** modes, synthetic **demo** and **CSV-based analysis**.
