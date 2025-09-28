@@ -43,13 +43,13 @@ streamlit run app.py
 * Shadowing scale $σ_f$ [dB], noise $σ_n$ [dB], path-loss $\eta$, intercept $\beta_0$, area & sample size.
 * Mean settings (TX estimate toggle or fixed TX $(x,y)$).
 
-1. Analyze tab:
+5. Analyze tab:
 * Upload Training CSV: `x, y, prx_dbm`.
 * Upload Test CSV (optional):
   * With ground truth: `x, y, prx_dbm` → RMSE computed.
   * Without ground truth: `x, y` → predictions only.
 
-1. Results & Download:
+6. Results & Download:
 * Composite heatmaps PNG, kernel & mean figures PNG.
 * Downloads: grid predictions CSV, test predictions CSV (if any), metrics JSON, RMSE display.
 
