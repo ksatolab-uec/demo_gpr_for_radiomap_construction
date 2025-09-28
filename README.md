@@ -1,7 +1,7 @@
 # Gaussian Process Regression for Radio Map Construction
 
 Demo for **radio map construction** using **Gaussian Process Regression (GPR)** with switchable kernels and mean models.  
-Supports both **GUI (Streamlit)** and **CUI (CLI)** modes, synthetic **demo** and **CSV-based analysis**.
+Supports both **GUI (Streamlit)** and **CLI** modes, synthetic **demo** and **CSV-based analysis**.
 
 ![](./example.png)
 ---
@@ -54,7 +54,7 @@ streamlit run app.py
 * Downloads: grid predictions CSV, test predictions CSV (if any), metrics JSON, RMSE display.
 
 
-## How to Use (CUI Mode) - `gp_radio_map.py`
+## How to Use (CLI Mode) - `gp_radio_map.py`
 ### CSV formats
 * Training (required for analyze)
 `x, y, prx_dbm`
