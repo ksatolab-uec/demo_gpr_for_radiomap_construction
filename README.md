@@ -41,7 +41,7 @@ streamlit run app.py
 
 * Demo tab options:
 * Shadowing scale $σ_f$ [dB], noise $σ_n$ [dB], path-loss $\eta$, intercept $\beta_0$, area & sample size.
-* Mean settings (TX estimate toggle or fixed TX $(x,y)$).
+* Mean settings (TX estimate toggle or fixed TX ($x$, $y$)).
 
 5. Analyze tab:
 * Upload Training CSV: `x, y, prx_dbm`.
@@ -62,7 +62,7 @@ streamlit run app.py
   * With ground truth: `x, y, prx_dbm`
   * Without ground truth: `x, y`
 
-### Demo Example
+### Demo Example (no CSV needed)
 ```bash
 python gp_radio_map.py \
   --mode demo \
