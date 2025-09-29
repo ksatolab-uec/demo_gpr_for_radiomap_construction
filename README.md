@@ -55,6 +55,11 @@ streamlit run app.py
 
 
 ## How to Use (CLI Mode) - `gp_radio_map.py`
+This code demonstrates a simulation-based radio map construction without any options.
+```bash
+python gp_radio_map.py
+```
+
 ### CSV formats
 * Training (required for analyze)
 `x, y, prx_dbm`

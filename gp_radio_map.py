@@ -403,7 +403,7 @@ def load_csv_xy_prx(path: str):
 
 def main():
     ap = argparse.ArgumentParser(description="Gaussian-Process-based Radio Map Construction")
-    ap.add_argument("--mode", choices=["demo", "analyze"], required=True)
+    ap.add_argument("--mode", choices=["demo", "analyze"], default="demo", help="Operation mode")
     ap.add_argument("--kernel", choices=list(KERNELS.keys()), default="exponential", help="Estimation kernel")
     ap.add_argument("--mean", choices=["logdistance", "mean"], default="logdistance", help="Mean model")
     ap.add_argument("--restarts", type=int, default=8, help="Multi-start times for hyperparameter optimization")
@@ -412,7 +412,7 @@ def main():
     ap.add_argument("--demo-n", type=int, default=50)
     ap.add_argument("--area", type=float, default=200.0)
     ap.add_argument("--tx-x", type=float, default=0.0)
-    ap.add_argument("--tx-y", type=float, default=None)
+    ap.add_argument("--tx-y", type=float, default=100.0)
     ap.add_argument("--eta", type=float, default=3.0)
     ap.add_argument("--beta0", type=float, default=30.0)
     ap.add_argument("--dcor", type=float, default=20.0, help="True correlation distance d_cor = ℓ/ln 2 [m]")
